@@ -1,0 +1,12 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "Minimal",
+  "baseFontSize": 16,
+  "textFontFamily": "",
+  "accentColor": "",
+  "interfaceFontFamily": "",
+  "translucency": false,
+  "enabledCssSnippets": [
+    "life-os-custom"
+  ]
+}

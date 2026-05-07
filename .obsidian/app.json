@@ -1,0 +1,29 @@
+{
+  "monoFontFamily": "",
+  "useMarkdownLinks": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "01-Inbox",
+  "attachmentFolderPath": "Attachments",
+  "showLineNumber": true,
+  "promptDelete": true,
+  "trashOption": "local",
+  "foldHeading": true,
+  "defaultViewMode": "preview",
+  "livePreview": true,
+  "legacyEditor": false,
+  "spellcheck": true,
+  "strictLineBreaks": false,
+  "showFrontmatter": false,
+  "showUnsupportedFiles": false,
+  "readableLineLength": true,
+  "tabSize": 2,
+  "autoPairBrackets": true,
+  "autoPairMarkdown": true,
+  "smartIndentList": true,
+  "pdfExportSettings": {
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscaleEmbeddedFonts": true
+  }
+}

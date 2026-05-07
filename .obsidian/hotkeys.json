@@ -1,0 +1,29 @@
+{
+  "templater-obsidian:Insert Template": [
+    { "modifiers": ["Alt"], "key": "T" }
+  ],
+  "obsidian-tasks-plugin:toggle-done": [
+    { "modifiers": ["Alt"], "key": "D" }
+  ],
+  "quickadd:runQuickAdd": [
+    { "modifiers": ["Alt"], "key": "A" }
+  ],
+  "obsidian-periodic-notes:open-daily-note": [
+    { "modifiers": ["Alt"], "key": "J" }
+  ],
+  "obsidian-periodic-notes:open-weekly-note": [
+    { "modifiers": ["Alt", "Shift"], "key": "W" }
+  ],
+  "dataview:dataview-force-refresh-views": [
+    { "modifiers": ["Alt"], "key": "R" }
+  ],
+  "homepage:open-homepage": [
+    { "modifiers": ["Alt"], "key": "H" }
+  ],
+  "obsidian-kanban:create-new-kanban-board": [
+    { "modifiers": ["Alt"], "key": "K" }
+  ],
+  "graph:open": [
+    { "modifiers": ["Alt"], "key": "G" }
+  ]
+}

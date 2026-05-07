@@ -1,0 +1,27 @@
+{
+  "enabled_templates_hotkeys": [],
+  "template_hotkeys": [],
+  "templates_pairs": [],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "Scripts",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    { "folder": "06-Journal/Daily", "path": "Templates/TPL Daily Journal" },
+    { "folder": "06-Journal/Weekly", "path": "Templates/TPL Weekly Review" },
+    { "folder": "06-Journal/Monthly", "path": "Templates/TPL Monthly Review" },
+    { "folder": "03-Projects/Active", "path": "Templates/TPL Project" },
+    { "folder": "05-Knowledge/Books", "path": "Templates/TPL Book Note" },
+    { "folder": "05-Knowledge/Research", "path": "Templates/TPL Research Note" },
+    { "folder": "07-Goals/Annual", "path": "Templates/TPL Annual Goal" },
+    { "folder": "07-Goals/Quarterly", "path": "Templates/TPL Quarterly Goal" },
+    { "folder": "02-Areas", "path": "Templates/TPL Area" },
+    { "folder": "04-Resources", "path": "Templates/TPL Resource" },
+    { "folder": "05-Knowledge/Concepts", "path": "Templates/TPL Concept" }
+  ],
+  "templates_folder": "Templates",
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false
+}

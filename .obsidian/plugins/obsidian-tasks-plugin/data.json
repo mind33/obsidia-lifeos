@@ -1,0 +1,28 @@
+{
+  "globalQuery": "",
+  "globalFilter": "",
+  "removeGlobalFilter": false,
+  "setCreatedDate": true,
+  "statusSettings": {
+    "coreStatuses": [
+      { "symbol": " ", "name": "Todo", "nextStatusSymbol": "/", "availableAsCommand": true },
+      { "symbol": "/", "name": "In Progress", "nextStatusSymbol": "x", "availableAsCommand": true },
+      { "symbol": "x", "name": "Done", "nextStatusSymbol": " ", "availableAsCommand": true },
+      { "symbol": "-", "name": "Cancelled", "nextStatusSymbol": " ", "availableAsCommand": true },
+      { "symbol": "!", "name": "Important", "nextStatusSymbol": "x", "availableAsCommand": true },
+      { "symbol": "?", "name": "Maybe", "nextStatusSymbol": "x", "availableAsCommand": true },
+      { "symbol": "b", "name": "Bookmark", "nextStatusSymbol": " ", "availableAsCommand": true },
+      { "symbol": "i", "name": "Information", "nextStatusSymbol": " ", "availableAsCommand": true }
+    ],
+    "customStatuses": []
+  },
+  "taskFormat": "tasksPluginEmoji",
+  "recurrenceOnNextLine": false,
+  "autoSuggestInEditor": true,
+  "autoSuggestMinMatch": 0,
+  "autoSuggestMaxItems": 20,
+  "provideAccessKeys": true,
+  "useFilenameAsScheduledDate": false,
+  "maxTasksListRendered": 1000,
+  "explainQueryInFrontmatter": false
+}
