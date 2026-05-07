@@ -6,15 +6,24 @@
 module.exports = async (params) => {
     const { quickAddApi: { inputPrompt, suggester }, app } = params;
 
+    // Notice is a global in the Obsidian runtime; provide a console fallback for tests
+    const showNotice = (msg) => {
+        try { new Notice(msg); } catch (_) { console.log(msg); }
+    };
+
     // 1. Task name (required)
     const taskName = await inputPrompt("📝 Task name");
     if (!taskName) return;
 
     // 2. Due date (optional — blank to skip)
     const dueDateRaw = await inputPrompt("📅 Due date (YYYY-MM-DD) — leave blank to skip");
-    const dueDate = dueDateRaw && /^\d{4}-\d{2}-\d{2}$/.test(dueDateRaw.trim())
-        ? dueDateRaw.trim()
-        : null;
+    let dueDate = null;
+    if (dueDateRaw && /^\d{4}-\d{2}-\d{2}$/.test(dueDateRaw.trim())) {
+        const parsed = new Date(dueDateRaw.trim() + "T00:00:00");
+        if (!isNaN(parsed.getTime())) {
+            dueDate = dueDateRaw.trim();
+        }
+    }
 
     // 3. Priority (optional)
     const priorityChoice = await suggester(
@@ -42,7 +51,7 @@ module.exports = async (params) => {
     const file = app.vault.getAbstractFileByPath(targetPath);
 
     if (!file) {
-        new Notice(`❌ Could not find ${targetPath}`);
+        showNotice(`❌ Could not find ${targetPath}`);
         return;
     }
 
@@ -54,8 +63,9 @@ module.exports = async (params) => {
 
     let newContent;
     if (headingIndex !== -1) {
-        // Find the end of the heading line and insert task after it
-        const afterHeading = content.indexOf("\n", headingIndex) + 1;
+        // Find the end of the heading line; if no newline found, append after heading
+        const newlineIndex = content.indexOf("\n", headingIndex);
+        const afterHeading = newlineIndex !== -1 ? newlineIndex + 1 : content.length;
         newContent =
             content.slice(0, afterHeading) +
             taskLine + "\n" +
@@ -66,5 +76,5 @@ module.exports = async (params) => {
     }
 
     await app.vault.modify(file, newContent);
-    new Notice(`✅ Task added: ${taskName}`);
+    showNotice(`✅ Task added: ${taskName}`);
 };
